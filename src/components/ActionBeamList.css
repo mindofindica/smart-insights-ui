@@ -1,0 +1,51 @@
+.action-beam-list {
+  display: flex;
+  gap: 8px;
+}
+
+.action-beam-list.horizontal {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.action-beam-list.vertical {
+  flex-direction: column;
+}
+
+.action-beam {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.action-beam:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.action-beam.primary {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.action-beam.primary:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.action-icon {
+  font-size: 16px;
+}
+
+.action-label {
+  white-space: nowrap;
+}

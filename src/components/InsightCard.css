@@ -1,0 +1,102 @@
+.insight-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s;
+}
+
+.insight-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.insight-card.compact {
+  padding: 12px;
+}
+
+.insight-header {
+  margin-bottom: 12px;
+}
+
+.insight-meta {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.insight-type,
+.entity-type {
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.insight-type {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.entity-type {
+  background: #f3e8ff;
+  color: #7e22ce;
+}
+
+.confidence {
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.insight-card.high .confidence {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.insight-card.medium .confidence {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.insight-card.low .confidence {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.insight-title {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.entity-name {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.insight-body {
+  margin-bottom: 16px;
+}
+
+.insight-summary {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.insight-footer {
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.insight-timestamp {
+  margin-top: 12px;
+  font-size: 11px;
+  color: #9ca3af;
+}
